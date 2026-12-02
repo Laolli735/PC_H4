@@ -1,0 +1,10 @@
+#CODESYS väliaikaiset, käyttäjäkohtaiset ja lukkotiedostot
+*.~u
+*.opt
+*.bootinfo
+*.compileinfo
+*.csv
+*.Device.*
+*-AllUsers.*
+*-lauri-*
+*_project.*
